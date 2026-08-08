@@ -1,0 +1,6 @@
+@CoworkingBooking.API_HostAddress = http://localhost:5005
+
+GET {{CoworkingBooking.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
